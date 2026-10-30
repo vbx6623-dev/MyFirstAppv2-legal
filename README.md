@@ -50,7 +50,7 @@ GitHub Actions tự deploy — đợi 1–2 phút rồi refresh URL.
 
 ## Đồng bộ với app
 
-URL trong app lấy từ [`app/constants/legal.ts`](../app/constants/legal.ts) và [`app.json`](../app.json) → `extra.privacyPolicyUrl`, `supportUrl`.
+URL trong app lấy từ [`src/constants/legal.ts`](../src/constants/legal.ts) và [`app.json`](../app.json) → `extra.privacyPolicyUrl`, `supportUrl`.
 
 Sau khi đổi URL, cập nhật cả:
 - `legal.ts`
