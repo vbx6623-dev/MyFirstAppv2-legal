@@ -3,13 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Trung tâm hỗ trợ kỹ thuật, liên hệ và hướng dẫn chế độ App Reviewer — DN TUNING V2" />
-  <title>Hỗ trợ Kỹ thuật &amp; App Review — DN TUNING V2</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="Hướng dẫn kỹ thuật nghiên cứu, thông tin liên hệ và quy trình kiểm thử Chế độ Xem Thử (App Review Guide) — DN TUNING V2." />
+  <title>Hướng Dẫn Kỹ Thuật &amp; App Review — DN TUNING V2</title>
 
-  <!-- Google Fonts Preconnect & Stylesheets -->
+  <link rel="canonical" href="https://vbx6623-dev.github.io/MyFirstAppv2-legal/support.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="Hướng Dẫn Kỹ Thuật &amp; App Review — DN TUNING V2" />
+  <meta property="og:description" content="Tài liệu hướng dẫn chế độ mô phỏng tĩnh (Preview Mode) dành cho đội ngũ kiểm duyệt kho ứng dụng và cộng đồng học tập điện tử nhúng." />
+  <meta property="og:url" content="https://vbx6623-dev.github.io/MyFirstAppv2-legal/support.html" />
+  <meta property="og:image" content="https://vbx6623-dev.github.io/MyFirstAppv2-legal/assets/og-cover.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/style.css" />
 </head>
@@ -19,27 +30,30 @@
   <div class="header-sticky-wrapper">
     <div class="wrap">
       <header class="site-header">
-        <a href="index.html" class="brand">
-          <div class="brand-mark-wrapper">
-            <div class="brand-mark-glow"></div>
-            <div class="brand-mark">DN</div>
-          </div>
-          <div class="brand-info">
-            <span class="brand-name">DN TUNING V2</span>
-            <span class="brand-tag">ECU Bluetooth Telemetry</span>
-          </div>
-        </a>
+        <div class="brand-top-row">
+          <a href="index.html" class="brand">
+            <img src="assets/brand_logo.png" alt="Logo DN TUNING V2" width="42" height="42" class="brand-logo-img" />
+            <div class="brand-info">
+              <span class="brand-name">DN TUNING V2</span>
+              <span class="brand-tag">Dự Án Cá Nhân · BLE Telemetry</span>
+            </div>
+          </a>
+          <a class="mobile-header-cta" href="https://apps.apple.com/vn/app/dn-tuning/id6788207538" target="_blank" rel="noopener noreferrer">App Store</a>
+        </div>
 
-        <nav class="nav">
+        <nav class="nav" aria-label="Điều hướng chính">
           <a href="index.html">Trang chủ</a>
-          <a href="support.html" class="active">Hỗ trợ &amp; Reviewer</a>
-          <a href="privacy-policy.html">Quyền riêng tư</a>
+          <a href="support.html" class="active">Hướng dẫn<span class="nav-ext"> &amp; Reviewer</span></a>
+          <a href="privacy-policy.html"><span class="nav-ext">Quyền </span>Riêng tư</a>
           <a href="terms-of-use.html">Điều khoản</a>
         </nav>
 
         <div class="header-action">
-          <a class="btn btn-primary" href="https://testflight.apple.com/join/CdrWXUtA" target="_blank" rel="noopener" style="padding: 10px 18px; font-size: 0.875rem;">
-            Tải iOS TestFlight
+          <a class="btn btn-primary btn-sm" href="https://apps.apple.com/vn/app/dn-tuning/id6788207538" target="_blank" rel="noopener noreferrer">
+            App Store
+          </a>
+          <a class="btn btn-cyan btn-sm" href="https://play.google.com/store/apps/details?id=com.duong.mybluetoothappv2" target="_blank" rel="noopener noreferrer">
+            CH Play
           </a>
         </div>
       </header>
@@ -47,127 +61,141 @@
   </div>
 
   <div class="wrap">
-    <!-- Centered Hero Header -->
-    <section class="hero-centered-section" style="margin-bottom: 30px;">
+    <section class="hero-centered-section" style="margin-bottom: 32px;">
       <div class="hero-centered-content">
         <div class="status-badge">
-          <div class="status-dot"></div>
-          <span>Trung tâm Trợ giúp &amp; Kỹ thuật 24/7</span>
+          <span class="status-dot"></span>
+          <span>Tài Liệu Trao Đổi Học Thuật &amp; Hướng Dẫn Kiểm Duyệt Kho Ứng Dụng</span>
         </div>
 
         <h1 class="hero-centered-title">
-          HỖ TRỢ KỸ THUẬT &amp; <br />
+          HƯỚNG DẪN KỸ THUẬT &amp;<br />
           <span class="hero-title-highlight">APP REVIEWER GUIDE</span>
         </h1>
 
         <p class="hero-centered-desc">
-          Giải đáp các vấn đề kết nối Bluetooth BLE, kích hoạt thiết bị đối tác, cấu hình bản đồ ECU 
-          và hướng dẫn chi tiết cho đội ngũ kiểm duyệt ứng dụng Apple App Store &amp; Google Play Store.
+          Tổng hợp hướng dẫn kết nối bo mạch vi điều khiển Bluetooth BLE trên bàn thử tĩnh cá nhân, giải đáp lỗi phần mềm và quy trình trải nghiệm <strong>Chế độ Xem Thử (Preview Mode)</strong> dành cho kiểm duyệt viên Apple App Store &amp; Google Play Store.
         </p>
 
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://testflight.apple.com/join/CdrWXUtA" target="_blank" rel="noopener">
-            🍏 Tải iOS (TestFlight)
+          <a class="btn btn-primary" href="https://apps.apple.com/vn/app/dn-tuning/id6788207538" target="_blank" rel="noopener noreferrer">
+            Tải trên App Store (iOS)
           </a>
-          <a class="btn btn-primary" href="https://drive.google.com/drive/folders/17eNZXOpQanum71BQGh1-zJCAau_wBWP2?usp=sharing" target="_blank" rel="noopener" style="background: linear-gradient(135deg, #00e5ff, #0099ff); color: #04060d;">
-            🤖 Tải Android (APK Drive)
+          <a class="btn btn-cyan" href="https://play.google.com/store/apps/details?id=com.duong.mybluetoothappv2" target="_blank" rel="noopener noreferrer">
+            Tải trên Google Play (CH Play)
           </a>
-          <a class="btn btn-ghost" href="mailto:vbx6623@gmail.com?subject=DN%20TUNING%20V2%20%E2%80%94%20H%E1%BB%97%20tr%E1%BB%A3">
-            Email Hỗ Trợ
+          <a class="btn btn-ghost" href="mailto:vbx6623@gmail.com?subject=DN%20TUNING%20V2%20%E2%80%94%20Trao%20%C4%91%E1%BB%95i%20k%E1%BB%B9%20thu%E1%BA%ADt">
+            Email Trao Đổi Kỹ Thuật
           </a>
         </div>
       </div>
     </section>
 
-    <main class="card">
-      <h2>Kênh thông tin trực tiếp</h2>
+    <main id="main-content" class="card">
+      <h2>1. Kênh Liên Hệ &amp; Báo Lỗi Phần Mềm (Phi Lợi Nhuận)</h2>
+      <p>
+        Dự án <strong>DN TUNING V2</strong> được phát triển cá nhân và chia sẻ miễn phí phục vụ cộng đồng nghiên cứu điện tử nhúng (không kinh doanh, không thu bất kỳ khoản tiền nào). Khi cần báo lỗi giao diện hoặc trao đổi kỹ thuật giao thức BLE, bạn có thể liên hệ qua:
+      </p>
       <ul>
-        <li><strong>Link tải iOS TestFlight:</strong> <a href="https://testflight.apple.com/join/CdrWXUtA" target="_blank" rel="noopener">Apple TestFlight Join Link</a></li>
-        <li><strong>Link tải Android APK:</strong> <a href="https://drive.google.com/drive/folders/17eNZXOpQanum71BQGh1-zJCAau_wBWP2?usp=sharing" target="_blank" rel="noopener">Google Drive Android APK</a></li>
-        <li><strong>Email chính thức:</strong> <a href="mailto:vbx6623@gmail.com">vbx6623@gmail.com</a></li>
-        <li><strong>Facebook Fanpage:</strong> <a href="https://www.facebook.com/share/1Fj2tzWj4P/?mibextid=wwXIfr" target="_blank" rel="noopener">DN TUNING Facebook Community</a></li>
-        <li><strong>Kênh Video TikTok:</strong> <a href="https://www.tiktok.com/@duongthatthax?_r=1&amp;_t=ZS-97rjvl7gV2O" target="_blank" rel="noopener">@duongthatthax (Kỹ thuật &amp; Hướng dẫn)</a></li>
-        <li><strong>Đại diện kỹ thuật:</strong> Nguyễn Văn Dương</li>
+        <li><strong>Email kỹ thuật chính thức:</strong> <a href="mailto:vbx6623@gmail.com">vbx6623@gmail.com</a></li>
+        <li><strong>Cửa hàng iOS chính thức:</strong> <a href="https://apps.apple.com/vn/app/dn-tuning/id6788207538" target="_blank" rel="noopener noreferrer">Apple App Store — DN TUNING</a></li>
+        <li><strong>Cửa hàng Android chính thức:</strong> <a href="https://play.google.com/store/apps/details?id=com.duong.mybluetoothappv2" target="_blank" rel="noopener noreferrer">Google Play (CH Play) — DN TUNING V2</a></li>
+        <li><strong>Cộng đồng trao đổi học thuật:</strong> <a href="https://www.facebook.com/share/1Fj2tzWj4P/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Nhóm Kỹ thuật Facebook</a> · <a href="https://www.tiktok.com/@duongthatthax?_r=1&amp;_t=ZS-97rjvl7gV2O" target="_blank" rel="noopener noreferrer">Kênh Kiến thức TikTok (@duongthatthax)</a></li>
+        <li><strong>Cá nhân tự phát triển phần mềm:</strong> Nguyễn Văn Dương (Độc lập · Phi lợi nhuận)</li>
       </ul>
 
-      <h2>Thông tin nên cung cấp khi yêu cầu hỗ trợ</h2>
+      <h2>2. Thông Tin Kỹ Thuật Cần Ghi Rõ Khi Báo Lỗi Ứng Dụng</h2>
       <ul>
-        <li>Phiên bản ứng dụng đang sử dụng (Có thể xem tại tab <strong>Cài đặt</strong>).</li>
-        <li>Thiết bị di động &amp; Phiên bản hệ điều hành (ví dụ: iPhone 15 iOS 17 hoặc Samsung Galaxy S23 Android 14).</li>
-        <li>Địa chỉ MAC module Bluetooth DN TUNING (Nếu sự cố liên quan đến kết nối hoặc kích hoạt bản quyền).</li>
-        <li>Mô tả ngắn gọn các bước xảy ra lỗi hoặc ảnh chụp màn hình bị ảnh hưởng.</li>
+        <li>Phiên bản ứng dụng đang cài đặt (hiển thị tại mục <strong>Cài đặt</strong> trong ứng dụng).</li>
+        <li>Dòng thiết bị di động &amp; phiên bản hệ điều hành (ví dụ: iPhone 15 — iOS 18 hoặc thiết bị Android 15).</li>
+        <li>Mô tả các bước tái hiện sự cố kết nối BLE trên bàn thử nghiệm tĩnh kèm ảnh chụp màn hình thông báo lỗi (nếu có).</li>
       </ul>
 
       <div class="info-box">
         <div class="info-box-title">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="10"></circle>
             <line x1="12" y1="8" x2="12" y2="12"></line>
             <line x1="12" y1="16" x2="12.01" y2="16"></line>
           </svg>
-          Chế độ Xem Thử / Kiểm Thử (App Store Reviewer Mode)
+          Hướng Dẫn Dành Cho Kiểm Duyệt Viên (App Store &amp; Google Play Reviewer Mode)
         </div>
         <p>
-          Nếu bạn là Đội ngũ Kiểm duyệt ứng dụng của Apple / Google hoặc người dùng chưa có phần cứng ECU thật: 
-          Hãy mở ứng dụng <strong>DN TUNING V2</strong> → Chuyển sang Tab 4 <strong>Cài đặt</strong> → Bật <strong>Chế độ xem thử (Preview Mode)</strong>. 
-          Ứng dụng sẽ lập tức kích hoạt bộ mô phỏng LIVE telemetry, hiển thị bảng tuning (Map 1–4) đầy đủ mà không cần thiết bị BLE thật.
+          Nếu bạn là thành viên đội ngũ kiểm duyệt ứng dụng hoặc người học chưa có sẵn bo mạch vi điều khiển BLE vật lý:
+          Mở ứng dụng <strong>DN TUNING V2</strong> → Chuyển sang Tab 4 (<strong>Cài đặt</strong>) → Bật công tắc <strong>Chế độ xem thử (Preview Mode)</strong>.
+          Ứng dụng sẽ tự động sinh luồng dữ liệu cảm biến mô phỏng trong bộ nhớ để kiểm tra đầy đủ toàn bộ các màn hình mà không yêu cầu kết nối phần cứng ngoài.
         </p>
       </div>
 
-      <h2>Các bước kiểm thử ứng dụng dành cho Reviewer</h2>
+      <h2>3. Quy Trình 5 Bước Kiểm Thử Chức Năng Mô Phỏng</h2>
       <ol>
-        <li>Tải app về máy qua <a href="https://testflight.apple.com/join/CdrWXUtA" target="_blank" style="color: #00ff66;">iOS TestFlight</a> hoặc <a href="https://drive.google.com/drive/folders/17eNZXOpQanum71BQGh1-zJCAau_wBWP2?usp=sharing" target="_blank" style="color: #00e5ff;">Android APK Drive</a>.</li>
-        <li>Mở ứng dụng <strong>DN TUNING V2</strong> trên điện thoại.</li>
-        <li>Vào Tab 4 <strong>Cài đặt</strong> → Gạt công tắc bật <strong>Preview Mode (Chế độ xem thử)</strong>.</li>
-        <li>Truy cập <strong>Tab 1 (Dashboard LIVE)</strong> để xem bảng thông số tua máy, TPS, điện áp cảm biến mô phỏng.</li>
-        <li>Truy cập <strong>Tab 2 (Bảng Tinh Chỉnh)</strong> để thử nghiệm xem và thay đổi ma trận Lượng phun / Góc lửa trên Map 1–4.</li>
-        <li>Truy cập <strong>Màn hình Telemetry &amp; Dyno</strong> để trải nghiệm đồ hình 2D/3D Dyno và tính toán công suất động cơ.</li>
+        <li>Cài đặt ứng dụng miễn phí trực tiếp từ <a href="https://apps.apple.com/vn/app/dn-tuning/id6788207538" target="_blank" rel="noopener noreferrer">Apple App Store (iOS)</a> hoặc <a href="https://play.google.com/store/apps/details?id=com.duong.mybluetoothappv2" target="_blank" rel="noopener noreferrer">Google Play / CH Play (Android)</a>.</li>
+        <li>Mở ứng dụng <strong>DN TUNING V2</strong> trên điện thoại hoặc máy tính bảng.</li>
+        <li>Chuyển tới Tab 4 <strong>Cài đặt</strong> → Bật công tắc <strong>Chế độ xem thử (Preview Mode)</strong> (mọi lệnh ghi xuống phần cứng thật đều được khóa an toàn ở chế độ này).</li>
+        <li>Mở <strong>Tab 1 (Giám sát Cảm biến)</strong> để quan sát đồng hồ vòng tua RPM, điện áp ADC và nhiệt độ mô phỏng thời gian thực.</li>
+        <li>Mở <strong>Tab 2 &amp; Tab 3</strong> để kiểm tra giao diện ma trận số liệu 14 × 30, bảng hiệu chuẩn điện áp cảm biến và biểu đồ dữ liệu 3D.</li>
       </ol>
+
+      <div class="info-box info-box-amber">
+        <div class="info-box-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          Lưu Ý Phạm Vi Hỗ Trợ Học Thuật
+        </div>
+        <p>
+          Tác giả chỉ tiếp nhận phản hồi về lỗi phần mềm, giao diện người dùng và lý thuyết giao thức truyền thông vi điều khiển trên bàn thử nghiệm tĩnh. Tác giả <strong>từ chối hỗ trợ</strong> mọi câu hỏi liên quan đến việc can thiệp phương tiện giao thông đường bộ công cộng.
+        </p>
+      </div>
     </main>
   </div>
 
-  <!-- Multi-Column Footer -->
+  <!-- Unified Footer -->
   <footer class="site-footer-wrapper">
     <div class="wrap">
       <div class="footer-grid">
         <div>
           <div class="footer-brand-title">DN TUNING V2</div>
           <div class="footer-brand-desc">
-            Ứng dụng điều khiển, giám sát dữ liệu cảm biến LIVE và tinh chỉnh bản đồ ECU DN TUNING chuyên nghiệp trên thiết bị di động.
+            Dự án phần mềm cá nhân mã nguồn mở miễn phí, tự nghiên cứu độc lập nhằm tìm hiểu giao thức truyền thông BLE và trực quan hóa dữ liệu cảm biến trên bàn thử tĩnh.
           </div>
         </div>
 
         <div>
-          <div class="footer-col-title">Tải App Trực Tiếp</div>
+          <div class="footer-col-title">Tải App &amp; Pháp Lý</div>
           <div class="footer-links-col">
-            <a href="https://testflight.apple.com/join/CdrWXUtA" target="_blank" rel="noopener">🍏 iOS (Apple TestFlight)</a>
-            <a href="https://drive.google.com/drive/folders/17eNZXOpQanum71BQGh1-zJCAau_wBWP2?usp=sharing" target="_blank" rel="noopener">🤖 Android (File APK Drive)</a>
+            <a href="https://apps.apple.com/vn/app/dn-tuning/id6788207538" target="_blank" rel="noopener noreferrer">Apple App Store (iOS)</a>
+            <a href="https://play.google.com/store/apps/details?id=com.duong.mybluetoothappv2" target="_blank" rel="noopener noreferrer">Google Play / CH Play</a>
+            <a href="support.html">Hướng dẫn &amp; App Review</a>
+            <a href="privacy-policy.html">Chính sách Quyền riêng tư</a>
+            <a href="terms-of-use.html">Điều khoản &amp; Miễn trừ</a>
           </div>
         </div>
 
         <div>
-          <div class="footer-col-title">Kênh Trực Tuyến</div>
+          <div class="footer-col-title">Kênh Trao Đổi Kỹ Thuật</div>
           <div class="footer-links-col">
             <a href="mailto:vbx6623@gmail.com">vbx6623@gmail.com</a>
-            <a href="https://www.facebook.com/share/1Fj2tzWj4P/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook Community</a>
-            <a href="https://www.tiktok.com/@duongthatthax?_r=1&amp;_t=ZS-97rjvl7gV2O" target="_blank" rel="noopener">TikTok Channel</a>
+            <a href="https://www.facebook.com/share/1Fj2tzWj4P/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Cộng đồng Kỹ thuật Facebook</a>
+            <a href="https://www.tiktok.com/@duongthatthax?_r=1&amp;_t=ZS-97rjvl7gV2O" target="_blank" rel="noopener noreferrer">Kênh Chia sẻ Kiến thức TikTok</a>
           </div>
         </div>
 
         <div>
-          <div class="footer-col-title">Thông Tin Dự Án</div>
+          <div class="footer-col-title">Chủ Thể Phát Triển</div>
           <div class="footer-links-col">
-            <span style="font-size: 0.875rem; color: #94a3b8;">Tác giả &amp; Cộng đồng: Nguyễn Văn Dương</span>
-            <span style="font-size: 0.875rem; color: #94a3b8;">Giấy phép: MIT License (Mã nguồn mở miễn phí)</span>
-            <span style="font-size: 0.875rem; color: #94a3b8;">Mục đích: Nghiên cứu Kỹ thuật, Dyno &amp; Telemetry</span>
+            <span class="footer-meta-item">Cá nhân độc lập: Nguyễn Văn Dương</span>
+            <span class="footer-meta-item">Giấy phép: MIT License (Phi lợi nhuận)</span>
+            <span class="footer-meta-item">Phạm vi: Tự nghiên cứu &amp; Bàn thử tĩnh</span>
           </div>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Nguyễn Văn Dương · DN TUNING V2. All rights reserved.</p>
+        <p>© 2026 Cá nhân phát triển độc lập: Nguyễn Văn Dương · Dự án mã nguồn mở DN TUNING V2 (Phi lợi nhuận · Không kinh doanh).</p>
       </div>
     </div>
   </footer>
+
 </body>
 </html>
